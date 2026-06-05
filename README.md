@@ -1,4 +1,7 @@
 # OptionLab: Options Pricing & Greeks Dashboard
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://optionlab-5nedgfwc8ynxrkbcjszqmr.streamlit.app/)
+
+Live dashboard: https://optionlab-5nedgfwc8ynxrkbcjszqmr.streamlit.app/
 
 OptionLab is a Python-based options pricing dashboard that implements Black-Scholes valuation, Greeks calculation, implied volatility solving, and payoff visualization.
 
